@@ -1,0 +1,40 @@
+@echo off
+REM Model Training Script
+REM Trains the ResNet50 text classification model
+
+echo ========================================
+echo MODEL TRAINING - ResNet50
+echo ========================================
+echo.
+
+echo [1/3] Checking disk space...
+python backend\training\check_disk_space.py
+if %errorlevel% neq 0 (
+    echo.
+    echo ERROR: Insufficient disk space!
+    echo Please free up space and try again.
+    pause
+    exit /b 1
+)
+
+echo.
+echo [2/3] Starting model training...
+echo This may take 10-60 minutes depending on your hardware.
+echo.
+
+python backend\training\train_text_model.py
+
+if %errorlevel% neq 0 (
+    echo.
+    echo ERROR: Training failed!
+    echo Check the error messages above.
+    pause
+    exit /b 1
+)
+
+echo.
+echo [3/3] Training complete!
+echo Model saved to: .\results\text_model\final_model
+echo.
+
+pause

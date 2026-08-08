@@ -1,0 +1,49 @@
+@echo off
+REM Image Model Training Script
+REM Trains the RestNet-50 image analysis model
+
+echo ========================================
+echo IMAGE MODEL TRAINING - RestNet-50
+echo ========================================
+echo.
+
+echo [1/3] Checking disk space...
+python backend\training\check_disk_space.py
+if %errorlevel% neq 0 (
+    echo.
+    echo ERROR: Insufficient disk space!
+    echo Please free up space and try again.
+    pause
+    exit /b 1
+)
+
+echo.
+echo [2/3] Checking dataset...
+if not exist "data\real" (
+    echo NOTE: 'data\real' folder not found.
+    echo The script will generate dummy data for verification.
+    echo For real training, please add images to 'data\real' and 'data\fake'.
+    echo.
+)
+
+echo.
+echo [3/3] Starting model training...
+echo This may take 15-60 minutes depending on your hardware.
+echo.
+
+python backend\training\train_image_model.py
+
+if %errorlevel% neq 0 (
+    echo.
+    echo ERROR: Training failed!
+    echo Check the error messages above.
+    pause
+    exit /b 1
+)
+
+echo.
+echo Training complete!
+echo Model saved to: .\results\image_model\best_model.pth
+echo.
+
+pause

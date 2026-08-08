@@ -1,0 +1,57 @@
+declare module 'lucide-react' {
+  import { type SVGProps } from 'react'
+  export type IconProps = SVGProps<SVGSVGElement> & { size?: string | number }
+  export type LucideIcon = (props: IconProps) => JSX.Element
+  export const AlertTriangle: LucideIcon
+  export const ArrowRight: LucideIcon
+  export const ArrowUpRight: LucideIcon
+  export const Bot: LucideIcon
+  export const CalendarDays: LucideIcon
+  export const Camera: LucideIcon
+  export const Check: LucideIcon
+  export const CheckCircle2: LucideIcon
+  export const ChevronDown: LucideIcon
+  export const Coins: LucideIcon
+  export const Droplets: LucideIcon
+  export const Edit: LucideIcon
+  export const Edit2: LucideIcon
+  export const ExternalLink: LucideIcon
+  export const FileText: LucideIcon
+  export const Filter: LucideIcon
+  export const Image: LucideIcon
+  export const LayoutDashboard: LucideIcon
+  export const Loader2: LucideIcon
+  export const LogOut: LucideIcon
+  export const MapPin: LucideIcon
+  export const MessageCircle: LucideIcon
+  export const Minus: LucideIcon
+  export const Moon: LucideIcon
+  export const Pencil: LucideIcon
+  export const Plus: LucideIcon
+  export const RefreshCw: LucideIcon
+  export const Repeat: LucideIcon
+  export const Route: LucideIcon
+  export const Scan: LucideIcon
+  export const ScanFace: LucideIcon
+  export const Search: LucideIcon
+  export const Send: LucideIcon
+  export const Share2: LucideIcon
+  export const Shield: LucideIcon
+  export const ShoppingBag: LucideIcon
+  export const Sparkles: LucideIcon
+  export const Sun: LucideIcon
+  export const TrendingDown: LucideIcon
+  export const TrendingUp: LucideIcon
+  export const Type: LucideIcon
+  export const Upload: LucideIcon
+  export const User: LucideIcon
+  export const Wind: LucideIcon
+  export const X: LucideIcon
+  export const Zap: LucideIcon
+  export const Calendar: LucideIcon
+  export const SlidersHorizontal: LucideIcon
+  export const Star: LucideIcon
+  export const Grid3X3: LucideIcon
+  export const List: LucideIcon
+  export const ArrowUpRight: LucideIcon
+}

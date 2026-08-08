@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Products for moisturizers"
+  },
+  {
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Products for cleansers"
+  },
+  {
+    "name": "Sunscreens",
+    "slug": "sunscreens",
+    "description": "Products for sunscreens"
+  },
+  {
+    "name": "Acne Treatment",
+    "slug": "acne-treatment",
+    "description": "Products for acne treatment"
+  },
+  {
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Products for serums"
+  },
+  {
+    "name": "Face Oils",
+    "slug": "face-oils",
+    "description": "Products for face oils"
+  },
+  {
+    "name": "Face Masks",
+    "slug": "face-masks",
+    "description": "Products for face masks"
+  },
+  {
+    "name": "Exfoliants",
+    "slug": "exfoliants",
+    "description": "Products for exfoliants"
+  },
+  {
+    "name": "Toners",
+    "slug": "toners",
+    "description": "Products for toners"
+  },
+  {
+    "name": "Night Creams",
+    "slug": "night-creams",
+    "description": "Products for night creams"
+  }
+]

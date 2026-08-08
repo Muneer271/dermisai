@@ -1,0 +1,149 @@
+.hero-container {
+  position: relative;
+  height: 300vh;
+  background: #1A1A2E;
+}
+
+.hero-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.side-menu {
+  position: fixed;
+  left: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-icon span {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: #F5ECD7;
+  transition: all 0.3s ease;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: #C4622D;
+  text-transform: uppercase;
+}
+
+.hero-content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  text-align: center;
+  pointer-events: none;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(60px, 12vw, 160px);
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  color: #F5ECD7;
+  line-height: 1;
+  overflow: hidden;
+}
+
+.title-char {
+  display: inline-block;
+}
+
+.hero-subtitle {
+  margin-top: 1.5rem;
+}
+
+.subtitle-line {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(13px, 1.5vw, 16px);
+  font-weight: 400;
+  color: rgba(245, 236, 215, 0.6);
+  letter-spacing: 0.08em;
+  line-height: 1.8;
+}
+
+.scroll-progress {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.scroll-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: rgba(245, 236, 215, 0.4);
+  text-transform: uppercase;
+}
+
+.progress-track {
+  width: 80px;
+  height: 1px;
+  background: rgba(245, 236, 215, 0.15);
+}
+
+.progress-fill {
+  height: 100%;
+  background: #C4622D;
+  transition: width 0.1s ease;
+}
+
+.section-counter {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: rgba(245, 236, 215, 0.4);
+}
+
+.scroll-sections {
+  position: relative;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.content-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .side-menu { display: none; }
+  .hero-title { letter-spacing: 0.1em; }
+}
